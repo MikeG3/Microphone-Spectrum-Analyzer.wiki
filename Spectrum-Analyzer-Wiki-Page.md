@@ -10,7 +10,7 @@ Table of Contents
 [Mobile Support](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#mobile-support)
 [License](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#license)
 
-##Getting Started
+## Getting Started
 Clone or Download the Repository
 
 Clone the repository or download it as a ZIP file.
@@ -22,7 +22,7 @@ When prompted, click the "Start Spectrum Analyzer" button to grant microphone ac
 Required Permissions
 
 The analyzer requires access to the microphone. Ensure you allow microphone permissions when prompted.
-##How It Works
+## How It Works
 The Spectrum Analyzer uses the Web Audio API to visualize frequency data from real-time audio input. Here’s a breakdown of the process:
 
 AudioContext & AnalyserNode Setup
@@ -36,7 +36,7 @@ This data is visualized by rendering bars on a canvas, where each bar height cor
 Visualization
 
 The spectrum is displayed in a <canvas> element using JavaScript and HTML5 Canvas API for animation.
-Code Overview
+## Code Overview
 HTML Structure
 
 A simple structure with an header, a canvas element for visualization, and a button to start the analyzer.
@@ -49,7 +49,7 @@ JavaScript Code
 
 Initializes AudioContext, sets up AnalyserNode, requests microphone access, and animates the frequency data on the canvas.
 
-Troubleshooting
+## Troubleshooting
 "AudioContext was not allowed to start" Error
 
 This issue often occurs because mobile browsers require user interaction to start AudioContext. The Start Spectrum Analyzer button ensures user gesture compliance to prevent this error.
