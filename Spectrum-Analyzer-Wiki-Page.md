@@ -62,7 +62,7 @@ Ensure that the browser has permission to use the microphone. Check settings if 
 No Visualization
 
 Verify that the draw() function is being called, and confirm the microphone is picking up sound. Connect the device to chrome://inspect to view console logs for errors.
-Mobile Support
+## Mobile Support
 Mobile compatibility is handled by adding touch event listeners. Please ensure your browser is updated to support Web Audio API features. Some mobile browsers may need to enable microphone permissions manually.
 
 Note: Testing on Chrome for Android generally yields the best results for this project.
