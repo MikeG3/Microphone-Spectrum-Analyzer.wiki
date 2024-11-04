@@ -1,4 +1,4 @@
-Spectrum Analyzer using HTML, CSS, and JavaScript
+### Spectrum Analyzer using HTML, CSS, and JavaScript
 
 This project is a web-based audio spectrum analyzer built using the Web Audio API. It visualizes real-time audio input, allowing users to view frequency bars of the input from their device's microphone.
 
@@ -10,7 +10,7 @@ Table of Contents
 [Mobile Support](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#mobile-support)
 [License](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#license)
 
-Getting Started
+##Getting Started
 Clone or Download the Repository
 
 Clone the repository or download it as a ZIP file.
@@ -22,7 +22,7 @@ When prompted, click the "Start Spectrum Analyzer" button to grant microphone ac
 Required Permissions
 
 The analyzer requires access to the microphone. Ensure you allow microphone permissions when prompted.
-How It Works
+##How It Works
 The Spectrum Analyzer uses the Web Audio API to visualize frequency data from real-time audio input. Here’s a breakdown of the process:
 
 AudioContext & AnalyserNode Setup
