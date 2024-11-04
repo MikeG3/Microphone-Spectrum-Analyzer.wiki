@@ -39,91 +39,16 @@ The spectrum is displayed in a <canvas> element using JavaScript and HTML5 Canva
 Code Overview
 HTML Structure
 
-A simple structure with an <h1> header, a <canvas> element for visualization, and a button to start the analyzer.
-html
-Copy code
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spectrum Analyzer</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <h1>Spectrum Analyzer</h1>
-    <canvas id="spectrum" width="800" height="400"></canvas>
-    <script src="script.js"></script>
-</body>
-</html>
-CSS Styling
+A simple structure with an header, a canvas element for visualization, and a button to start the analyzer.
+
 
 Center-aligns the elements and provides a border around the canvas.
 css
-Copy code
-body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    height: 100vh;
-    margin: 0;
-    background-color: #282c34;
-    color: white;
-}
 
-canvas {
-    border: 2px solid black;
-    display: block;
-}
 JavaScript Code
 
 Initializes AudioContext, sets up AnalyserNode, requests microphone access, and animates the frequency data on the canvas.
-javascript
-Copy code
-const canvas = document.getElementById('spectrum');
-const ctx = canvas.getContext('2d');
-let audioCtx, analyser, bufferLength, dataArray;
 
-// Button for user interaction to start the analyzer
-const startButton = document.createElement('button');
-startButton.textContent = "Start Spectrum Analyzer";
-document.body.insertBefore(startButton, canvas);
-startButton.addEventListener('click', startSpectrumAnalyzer);
-
-function startSpectrumAnalyzer() {
-    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    analyser = audioCtx.createAnalyser();
-    analyser.fftSize = 2048;
-    bufferLength = analyser.frequencyBinCount;
-    dataArray = new Uint8Array(bufferLength);
-
-    navigator.mediaDevices.getUserMedia({ audio: true })
-        .then(stream => {
-            const source = audioCtx.createMediaStreamSource(stream);
-            source.connect(analyser);
-            draw();
-        })
-        .catch(err => console.error('Error accessing microphone:', err));
-
-    startButton.style.display = 'none';
-}
-
-function draw() {
-    requestAnimationFrame(draw);
-    analyser.getByteFrequencyData(dataArray);
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-    const barWidth = (canvas.width / bufferLength) * 2.5;
-    let x = 0;
-
-    for (let i = 0; i < bufferLength; i++) {
-        const barHeight = dataArray[i] / 2;
-        ctx.fillStyle = `rgb(${barHeight + 100}, 50, 50)`;
-        ctx.fillRect(x, canvas.height - barHeight, barWidth, barHeight);
-        x += barWidth + 1;
-    }
-}
 Troubleshooting
 "AudioContext was not allowed to start" Error
 
