@@ -3,12 +3,12 @@ Spectrum Analyzer using HTML, CSS, and JavaScript
 This project is a web-based audio spectrum analyzer built using the Web Audio API. It visualizes real-time audio input, allowing users to view frequency bars of the input from their device's microphone.
 
 Table of Contents
-[Getting Started](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/_edit#getting-started)
-[How It Works](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/_edit#how-it-works)
-[Code Overview](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/_edit#code-overview)
-[Troubleshooting](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/_edit#troubleshooting)
-[Mobile Support](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/_edit#mobile-support)
-[License](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/_edit#license)
+[Getting Started](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#getting-started)
+[How It Works](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#how-it-works)
+[Code Overview](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#code-overview)
+[Troubleshooting](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#troubleshooting)
+[Mobile Support](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#mobile-support)
+[License](https://github.com/MikeG3/Microphone-Spectrum-Analyzer/wiki/Spectrum-Analyzer-Wiki-Page/#license)
 
 Getting Started
 Clone or Download the Repository
